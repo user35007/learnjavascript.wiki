@@ -14,6 +14,8 @@ https://www.quora.com/What-is-the-best-way-to-learn-JavaScript
 
 https://code.tutsplus.com/courses
 
+https://www.sololearn.com/
+
 https://www.khanacademy.org/computing/computer-programming
 
 https://www.w3schools.com/
